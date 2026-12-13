@@ -1,0 +1,34 @@
+/* AGENTIC_SDLC_FALLBACK_UI: the app's own CSS styled too few of its class names,
+   so each bare class gets a layout that fits its name. App styles still win. */
+.back-link { color: var(--ab-accent); text-decoration: none; }
+.breadcrumb-row { display: flex; flex-wrap: wrap; gap: 0.75rem; align-items: flex-end; }
+.button-secondary { background: var(--ab-surface); color: var(--ab-accent); }
+.checkbox-field { background: var(--ab-surface); border: 1px solid var(--ab-line); border-radius: var(--ab-radius); padding: 1.25rem; margin-bottom: 1.25rem; box-shadow: 0 1px 2px rgba(15, 23, 42, 0.04); }
+.checkbox-input { background: var(--ab-surface); border: 1px solid var(--ab-line); border-radius: var(--ab-radius); padding: 1.25rem; margin-bottom: 1.25rem; box-shadow: 0 1px 2px rgba(15, 23, 42, 0.04); }
+.conflict-card { background: var(--ab-surface); border: 1px solid var(--ab-line); border-radius: var(--ab-radius); padding: 1.25rem; margin-bottom: 1.25rem; box-shadow: 0 1px 2px rgba(15, 23, 42, 0.04); }
+.empty-state { background: var(--ab-surface); border: 1px solid var(--ab-line); border-radius: var(--ab-radius); padding: 1rem 1.25rem; }
+.field { display: flex; flex-direction: column; gap: 0.35rem; margin-bottom: 0.85rem; }
+.field-wide { display: flex; flex-direction: column; gap: 0.35rem; margin-bottom: 0.85rem; }
+.form-panel { background: var(--ab-surface); border: 1px solid var(--ab-line); border-radius: var(--ab-radius); padding: 1.25rem; margin-bottom: 1.25rem; box-shadow: 0 1px 2px rgba(15, 23, 42, 0.04); }
+.icon-danger { color: #b91c1c; background: #fef2f2; border: 1px solid #fecaca; border-radius: var(--ab-radius); padding: 0.6rem 0.85rem; }
+.inline-form { display: flex; flex-wrap: wrap; gap: 0.75rem; align-items: flex-end; }
+.inventory-meta { color: var(--ab-muted); font-size: 0.875rem; }
+.main-content { max-width: 1200px; margin: 0 auto; padding: 1.5rem; box-sizing: border-box; }
+.mapping-note { color: var(--ab-muted); font-size: 0.875rem; }
+.muted { color: var(--ab-muted); font-size: 0.875rem; }
+.page-heading { margin: 0 0 0.5rem; line-height: 1.25; }
+.page-section { background: var(--ab-surface); border: 1px solid var(--ab-line); border-radius: var(--ab-radius); padding: 1.25rem; margin-bottom: 1.25rem; box-shadow: 0 1px 2px rgba(15, 23, 42, 0.04); }
+.panel { background: var(--ab-surface); border: 1px solid var(--ab-line); border-radius: var(--ab-radius); padding: 1.25rem; margin-bottom: 1.25rem; box-shadow: 0 1px 2px rgba(15, 23, 42, 0.04); }
+.pattern-row { display: flex; flex-wrap: wrap; gap: 0.75rem; align-items: flex-end; }
+.preview-row { display: flex; flex-wrap: wrap; gap: 0.75rem; align-items: flex-end; }
+.resolution-controls { display: flex; flex-wrap: wrap; gap: 0.75rem; align-items: flex-end; }
+.state-error { background: var(--ab-surface); border: 1px solid var(--ab-line); border-radius: var(--ab-radius); padding: 1rem 1.25rem; }
+.state-success { background: var(--ab-surface); border: 1px solid var(--ab-line); border-radius: var(--ab-radius); padding: 1rem 1.25rem; }
+.status-banner { background: var(--ab-surface); border: 1px solid var(--ab-line); border-radius: var(--ab-radius); padding: 1rem 1.25rem; }
+.status-chip { background: var(--ab-surface); border: 1px solid var(--ab-line); border-radius: var(--ab-radius); padding: 1rem 1.25rem; }
+.subsection-title { background: var(--ab-surface); border: 1px solid var(--ab-line); border-radius: var(--ab-radius); padding: 1.25rem; margin-bottom: 1.25rem; box-shadow: 0 1px 2px rgba(15, 23, 42, 0.04); }
+.text-link { color: var(--ab-accent); text-decoration: none; }
+.top-nav { display: flex; flex-wrap: wrap; gap: 0.25rem 1rem; align-items: center; }
+.workflow-panel { background: var(--ab-surface); border: 1px solid var(--ab-line); border-radius: var(--ab-radius); padding: 1.25rem; margin-bottom: 1.25rem; box-shadow: 0 1px 2px rgba(15, 23, 42, 0.04); }
+.workspace-grid { display: grid; gap: 1rem; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); }
+.workspace-nav { display: flex; flex-wrap: wrap; gap: 0.25rem 1rem; align-items: center; }

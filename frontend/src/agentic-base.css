@@ -1,0 +1,56 @@
+/* AGENTIC_SDLC_BASE_UI: a clean baseline for every control and table.
+   All selectors use :where() (specificity 0), so any style the app defines wins. */
+:where(:root) {
+  --ab-ink: #1f2937; --ab-muted: #6b7280; --ab-line: #e5e7eb; --ab-bg: #f8fafc;
+  --ab-surface: #ffffff; --ab-accent: #1d4ed8; --ab-accent-ink: #ffffff; --ab-radius: 8px;
+  font-family: Inter, "Segoe UI", system-ui, -apple-system, sans-serif;
+  color: var(--ab-ink); background: var(--ab-bg); line-height: 1.5;
+}
+:where(body) { margin: 0; }
+:where(h1, h2, h3) { line-height: 1.25; margin: 0 0 0.6em; }
+:where(button) {
+  font: inherit; font-size: 0.875rem; font-weight: 600; cursor: pointer;
+  padding: 0.5rem 1rem; border-radius: var(--ab-radius);
+  border: 1px solid var(--ab-accent); background: var(--ab-accent); color: var(--ab-accent-ink);
+  transition: filter 0.15s ease, box-shadow 0.15s ease;
+}
+:where(button:hover:not(:disabled)) { filter: brightness(1.08); }
+:where(button:disabled) { opacity: 0.55; cursor: not-allowed; }
+:where(input, select, textarea) {
+  font: inherit; font-size: 0.875rem; padding: 0.45rem 0.65rem; min-height: 2.25rem;
+  border: 1px solid var(--ab-line); border-radius: var(--ab-radius);
+  background: var(--ab-surface); color: var(--ab-ink); box-sizing: border-box;
+}
+:where(input, select, textarea, button):focus-visible {
+  outline: none; box-shadow: 0 0 0 3px color-mix(in srgb, var(--ab-accent) 30%, transparent);
+}
+:where(label) { font-size: 0.8125rem; font-weight: 600; color: var(--ab-muted); }
+:where(h1) { font-size: 1.625rem; letter-spacing: -0.01em; }
+:where(h2) { font-size: 1.25rem; }
+:where(h3) { font-size: 1rem; }
+/* Navigation is quiet: filled accent buttons are for actions, never for tabs. */
+:where(nav button, header button, [role="tab"]) {
+  background: transparent; color: var(--ab-muted); border-color: transparent;
+  border-radius: var(--ab-radius); padding: 0.4rem 0.8rem; font-weight: 500;
+}
+:where(nav button:hover:not(:disabled), header button:hover:not(:disabled), [role="tab"]:hover) {
+  filter: none; background: color-mix(in srgb, var(--ab-accent) 8%, transparent); color: var(--ab-ink);
+}
+:where(nav button[aria-current], nav button.active, [role="tab"][aria-selected="true"]) {
+  background: color-mix(in srgb, var(--ab-accent) 12%, transparent); color: var(--ab-accent); font-weight: 600;
+}
+:where(nav a, header a) { color: var(--ab-muted); text-decoration: none; font-weight: 500; padding: 0.4rem 0.8rem; border-radius: var(--ab-radius); }
+:where(nav a:hover, header a:hover) { color: var(--ab-ink); background: color-mix(in srgb, var(--ab-accent) 8%, transparent); }
+:where(nav a[aria-current], nav a.active) { color: var(--ab-accent); background: color-mix(in srgb, var(--ab-accent) 12%, transparent); font-weight: 600; }
+:where(table) {
+  width: 100%; border-collapse: collapse; background: var(--ab-surface);
+  border: 1px solid var(--ab-line); border-radius: var(--ab-radius); overflow: hidden;
+}
+:where(th) {
+  text-align: left; font-size: 0.75rem; text-transform: uppercase; letter-spacing: 0.04em;
+  color: var(--ab-muted); background: var(--ab-bg); padding: 0.6rem 0.85rem;
+  border-bottom: 1px solid var(--ab-line);
+}
+:where(td) { padding: 0.6rem 0.85rem; border-bottom: 1px solid var(--ab-line); }
+:where(tbody tr:hover) { background: color-mix(in srgb, var(--ab-accent) 5%, transparent); }
+:where(pre) { white-space: pre-wrap; word-break: break-word; }
